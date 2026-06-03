@@ -1,0 +1,1 @@
+sys.path.append("\\192.168.1.15\user_data\RUTVIK\Documents\Meetul\One more\prodBankStatementPrediction\src")

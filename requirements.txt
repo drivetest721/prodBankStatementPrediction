@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+openpyxl
+aiohttp
+lxml
+html5lib
+ensure

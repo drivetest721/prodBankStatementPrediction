@@ -1,0 +1,108 @@
+{
+    "configuredBanks": [
+        "Bank of India",
+        "ICICI Bank",
+        "BOB",
+        "HDFC_2732",
+        "HDFC_3648",
+        "ICICI"
+    ],
+    "standardFormatTypes": {
+        "singleColumn": [
+            "serialNumber",
+            "id",
+            "date",
+            "checkNo",
+            "description",
+            "crOrDr",
+            "amount",
+            "balance"
+        ],
+        "doubleColumn": [
+            "serialNumber",
+            "id",
+            "date",
+            "checkNo",
+            "description",
+            "withdrawal",
+            "deposit"
+        ]
+    },
+    "_standardFormats": "Add new banks by following standard formats only. (Single column or Double column)",
+    "statementFormat": {
+        "Bank of India": {
+            "fileFormat": "xls",
+            "columnType": "singleColumn",
+            "columns": {
+                "serialNumber": "No.",
+                "id": "",
+                "date": "Txn Date",
+                "checkNo": "ChequeNo.",
+                "description": "Description",
+                "crOrDr": "Cr/Dr",
+                "amount": "Amount(INR)",
+                "balance": "Balance(INR)"
+            },
+            "uniqueColumn": "Description",
+            "embeddingDimension": 1536 
+        },
+        "ICICI": {
+            "fileFormat": "xlsx",
+            "columnType": "singleColumn",
+            "columns": {
+                "serialNumber": "S.N.",
+                "id": "Tran. Id",
+                "date": "Transaction Date",
+                "checkNo": "Cheque. No./Ref. No.",
+                "description": "Transaction Remarks",
+                "withdrawal": "Withdrawal Amt (INR)",
+                "deposit": "Deposit Amt (INR)",
+                "balance": "Balance (INR)"
+            },
+            "uniqueColumn": "Transaction Remarks",
+            "embeddingDimension": 1536
+        },
+        "BOB": {
+            "fileFormat": "xlsx",
+            "columnType": "singleColumn",
+            "columns": {
+                "date": "TRAN DATE",
+                "checkNo": "CHQ.NO.",
+                "description": "NARRATION",
+                "withdrawal": "WITHDRAWAL(DR)",
+                "deposit": "DEPOSIT(CR)",
+                "balance": "BALANCE(INR)"
+            },
+            "uniqueColumn": "NARRATION",
+            "embeddingDimension": 1536
+        },
+        "HDFC_2732": {
+            "fileFormat": "xls",
+            "columnType": "singleColumn",
+            "columns": {
+                "date": "Date",
+                "checkNo": "Chq./Ref.No.",
+                "description": "Narration",
+                "withdrawal": "Withdrawal Amt.",
+                "deposit": "Deposit Amt.",
+                "balance": "Closing Balance"
+            },
+            "uniqueColumn": "Narration",
+            "embeddingDimension": 1536
+        },
+        "HDFC_3648": {
+            "fileFormat": "xls",
+            "columnType": "singleColumn",
+            "columns": {
+                "date": "Date",
+                "checkNo": "Chq./Ref.No.",
+                "description": "Narration",
+                "withdrawal": "Withdrawal Amt.",
+                "deposit": "Deposit Amt.",
+                "balance": "Closing Balance"
+            },
+            "uniqueColumn": "Narration",
+            "embeddingDimension": 1536
+        }
+    }
+}

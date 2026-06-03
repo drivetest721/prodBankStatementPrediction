@@ -1,0 +1,333 @@
+{
+    "companies": [
+        "airen_construction",
+        "test_airen_construction",
+        "test_parag_traders",
+        "test_gwalia",
+        "gwalia",
+        "test_vis",
+        "test_abhinavInfra"
+    ],
+    "configured_banks": {
+        "test_airen_construction": [
+            "Bank of India"
+        ],
+        "airen_construction": [
+            "Bank of India"
+        ],
+        "test_parag_traders": [
+            "ICICI Bank"
+        ],
+        "test_gwalia": [
+            "BOB"
+        ],
+        "gwalia": [
+            "BOB"
+        ],
+        "test_vis": [
+            "HDFC_2732"
+        ]
+    },
+    "models": {
+        "test_airen_construction": {
+            "Bank of India": {
+                "Bank of India": "Bank Of India (C/a) - Demo",
+                "ml_model": "data/test_airen_construction/Bank of India/ml_models/rf_model_airen_construction_v1_20241224.pkl",
+                "ml_model_conf_thresold": 0.2,
+                "encoder": "data/test_airen_construction/Bank of India/ledger_data/label_encoder_master_ledgers_until_20241109.pkl",
+                "selected_columns": [
+                    "Description",
+                    "Tally Ledger"
+                ],
+                "target": "target",
+                "embedding_column": "Description",
+                "embedding_target": "Tally Ledger",
+                "hierarchy_2_threshold": 0.6,
+                "hierarchy_3_threshold": 0.8,
+                "UID": 10
+            }
+        },
+        "airen_construction": {
+            "Bank of India": {
+                "Bank of India": "Bank Of India (C/a)",
+                "Customer Name": "Airen Construction",
+                "ml_model": "Y:\\AI Data\\ML Models\\airen_construction\\Bank of India\\ml_models\\rf_model_airen_construction_v5_20250207_121418.pkl",
+                "encoder": "Y:\\AI Data\\ML Models\\airen_construction\\Bank of India\\ledger_data\\rf_encoder_airen_construction_v5_20250207_121417.pkl",
+                "ml_model_conf_thresold": 0.2,
+                "selected_columns": [
+                    "Description",
+                    "Tally Ledger"
+                ],
+                "target": "target",
+                "embedding_column": "Description",
+                "embedding_target": "Tally Ledger",
+                "hierarchy_2_threshold": 0.6,
+                "hierarchy_3_threshold": 0.5,
+                "UID": 11,
+                "ledger_encoder": "Y:\\AI Data\\ML Models\\airen_construction\\Bank of India\\embeddings\\ledger_encoder_airen_construction_v12_20250207_141405.pkl",
+                "words_to_remove_from_description": [
+                    "IBNEFT",
+                    "NEFT",
+                    "RTGS",
+                    "KKBK",
+                    "ICIC",
+                    "BARB",
+                    "SBIN",
+                    "PUNB",
+                    "IDFB",
+                    "UPI",
+                    "IMPS",
+                    "HDFC",
+                    "IBKL",
+                    "BKID",
+                    "UTIB",
+                    "TMBL",
+                    "IDBI",
+                    "StCon",
+                    "StUBP"
+                ]
+            }
+        },
+        "test_parag_traders": {
+            "ICICI Bank": {
+                "ICICI Bank": "ICICI A/c",
+                "Customer Name": "Parag Traders",
+                "ml_model": ".\\data\\test_parag_traders\\ICICI Bank\\ml_models\\rf_model_parag_traders_v1_20250115.pkl",
+                "encoder": ".\\data\\test_parag_traders\\ICICI Bank\\ledger_data\\rf_encoder_parag_traders_v1_20250115.pkl",
+                "ml_model_conf_thresold": 0.0,
+                "selected_columns": [
+                    "Transaction Remarks",
+                    "Tally Ledger"
+                ],
+                "target": "target",
+                "embedding_column": "Transaction Remarks",
+                "embedding_target": "Tally Ledger",
+                "hierarchy_2_threshold": 0.0,
+                "hierarchy_3_threshold": 0.6,
+                "UID": 2
+            }
+        },
+        "test_gwalia": {
+            "BOB": {
+                "BOB": "BOB -  30370400000266 - Demo",
+                "Customer Name": "Gwalia Sweets Pvt Ltd - (24-25)",
+                "ml_model": ".\\data\\test_gwalia\\BOB\\ml_models\\rf_model_test_gwalia_v3_20250410_193835.pkl",
+                "encoder": ".\\data\\test_gwalia\\BOB\\ledger_data\\rf_encoder_test_gwalia_v3_20250410_193835.pkl",
+                "ml_model_conf_thresold": 0.2,
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger Actual"
+                ],
+                "target": "target",
+                "embedding_column": "Narration",
+                "embedding_target": "Tally Ledger Actual",
+                "hierarchy_2_threshold": 0.5,
+                "hierarchy_3_threshold": 0.5,
+                "UID": 4,
+                "suspense_keywords_middle": [
+                    "SGHAHM",
+                    "CBDT TIN20",
+                    "razorpay",
+                    "MICR CLG",
+                    "DARIAP"
+                ],
+                "words_to_remove_from_description": [],
+                "ledger_encoder": ".\\data\\test_gwalia\\BOB\\embeddings\\ledger_encoder_test_gwalia_v1_20250407_135409.pkl",
+                "ledgerNumpyFilePath": ".\\data\\test_gwalia\\BOB\\embeddings\\test_gwalia_ledger_embeddings_v1_20250407_135409.npy",
+                "H3FilterList": [
+                    "SGHAHM",
+                    "CBDT TIN20",
+                    "razorpay",
+                    "MICR CLG",
+                    "DARIAP",
+                    "ZOMATO LIMITED",
+                    "BOBCARD",
+                    "BUNDL TECHNOLOGIES PRIVATE L",
+                    "BUNDL TECHNOLOGIES",
+                    "SWIGGY LIMITED",
+                    "SWIGGYLIMITED",
+                    "ADANIENERGY",
+                    "AMERICAN EXPRESS BANKING",
+                    "CHECKMATE FACILITY",
+                    "UGVCL",
+                    "TORRENTPOWER",
+                    "PGVCL",
+                    "MGVCL",
+                    "TORRENT POWER",
+                    "RESILIENT INNOVATIONS",
+                    "RESILIENTINNOVA",
+                    "BHARATPEPPG",
+                    "BHARAT PE",
+                    "CASH",
+                    "BY CASH",
+                    "CHG CASH HANDLING",
+                    "CHARGES FOR PORD",
+                    "CHARGES FOR :",
+                    "EBANK:SELF/",
+                    "PLUXEE IND",
+                    "Loan Recovery For30370600000864",
+                    "Loan Recovery For30370600001505",
+                    "Loan Recovery For30370600001792",
+                    "Loan Recovery For30370600002665",
+                    "Loan Recovery For30370600001833",
+                    "Loan Recovery For30370600000875",
+                    "Loan Recovery For30370600001834",
+                    "Loan Recovery For30370600001835",
+                    "Loan Recovery For30370600001766",
+                    "Loan Recovery For30370600001727",
+                    "Loan Recovery For30370600002450",
+                    "SHUBHAM PRODUCTS",
+                    "DIVYA DAIRY",
+                    "SHRI PARSHWA ENETERPRISES",
+                    "CHARGES FOR:",
+                    "INWARD RETURN",
+                    "OUTWARD RETURN",
+                    "DD CANCELLATION CHARGES",
+                    "12CLUB@YESBANK",
+                    "ISHWAR TRADING",
+                    "ISHWARLAL AND CO",
+                    "NAKODA TRADING",
+                    "AVENUE SUPERMARTS LIMI",
+                    "SHREE DUTTKRUPA LAMINATIO",
+                    "SHEEBA DAIRY",
+                    "GOPAL BHAVARLAL SAMARIYA",
+                    "MANMOHAN BESAN MILL",
+                    "WESTERN PROTEINS"
+                ],
+                "intDimensionSize": 1536,
+                "intTreeSize": 500,
+                "intRetrainLowerThreshold": 10
+            },
+            "Suspense Ledger": "Xyz"
+        },
+        "gwalia": {
+            "BOB": {
+                "BOB": "BOB -  30370400000266",
+                "Customer Name": "Gwalia Sweets Pvt Ltd - (24-25)",
+                "ml_model": ".\\data\\gwalia\\BOB\\ml_models\\rf_model_gwalia_v2_20250418_182454.pkl",
+                "encoder": ".\\data\\gwalia\\BOB\\ledger_data\\rf_encoder_gwalia_v2_20250418_182454.pkl",
+                "ml_model_conf_thresold": 0.0,
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger Actual"
+                ],
+                "target": "target",
+                "embedding_column": "Narration",
+                "embedding_target": "Tally Ledger Actual",
+                "hierarchy_2_threshold": 0.0,
+                "UID": 7,
+                "suspense_keywords_middle": [
+                    "SGHAHM",
+                    "CBDT TIN20",
+                    "razorpay",
+                    "MICR CLG",
+                    "DARIAP"
+                ],
+                "words_to_remove_from_description": [],
+                "intDimensionSize": 1536,
+                "intTreeSize": 500,
+                "intRetrainLowerThreshold": 10
+            },
+            "Suspense Ledger": "Xyz"
+        },
+        "test_vis": {
+            "HDFC_2732": {
+                "HDFC_2732": "HDFC - 50200024252732 Demo",
+                "Customer Name": "Vidhyarambh Education Society (2024-2025)",
+                "ml_model": ".\\data\\test_vis\\HDFC_2732\\ml_models\\rf_model_test_vis_v4_20250409_202515.pkl",
+                "encoder": ".\\data\\test_vis\\HDFC_2732\\ledger_data\\rf_encoder_test_vis_v4_20250409_202515.pkl",
+                "ml_model_conf_thresold": 0.0,
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger Actual"
+                ],
+                "target": "target",
+                "embedding_target": "Tally Ledger Actual",
+                "embedding_column": "Narration",
+                "hierarchy_2_threshold": 0.0,
+                "UID": 10,
+                "intDimensionSize": 1536,
+                "intTreeSize": 200,
+                "intRetrainLowerThreshold": 0
+            },
+            "HDFC_3648": {
+                "HDFC_3648": "HDFC - 50200015523648 Demo",
+                "Customer Name": "Vidhyarambh Education Society (2024-2025)",
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger"
+                ],
+                "target": "target",
+                "embedding_target": "Tally Ledger",
+                "hierarchy_2_threshold": 0.0,
+                "UID": 10
+            },
+            "Suspense Ledger": "Suspense"
+        },
+        "test_abhinavInfra": {
+            "ICICI": {
+                "ICICI": "I C I C I Bank - Demo",
+                "Customer Name": "Abhinav Infrabuild Pvt.Ltd.(24-26)",
+                "ml_model": ".\\data\\test_abhinavInfra\\ICICI\\ml_models\\rf_model_test_abhinavInfra_v7_20250611_211256.pkl",
+                "encoder": ".\\data\\test_abhinavInfra\\ICICI\\ledger_data\\rf_encoder_test_abhinavInfra_v7_20250611_211256.pkl",
+                "ledger_encoder": ".\\data\\test_abhinavInfra\\ICICI\\embeddings\\ledger_encoder_Abhinav.pkl",
+                "ml_model_conf_thresold": 0.3,
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger Actual"
+                ],
+                "target": "target",
+                "embedding_column": "Narration",
+                "embedding_target": "Tally Ledger Actual",
+                "hierarchy_2_threshold": 0.0,
+                "hierarchy_3_threshold": 0.5,
+                "UID": 11,
+                "suspense_keywords_middle": [],
+                "words_to_remove_from_description": [],
+                "ledgerNumpyFilePath": ".\\data\\test_abhinavInfra\\ICICI\\embeddings\\Abhinav_ledger_embeddings.npy",
+                "H3FilterList": [],
+                "intDimensionSize": 1536,
+                "intTreeSize": 200,
+                "intRetrainLowerThreshold": 2
+            },
+            "Suspense Ledger": "Suspense A/c."
+        },
+        "abhinavInfra": {
+            "ICICI": {
+                "ICICI": "I C I C I Bank - Demo",
+                "Customer Name": "Abhinav Infrabuild Pvt.Ltd.(24-26)",
+                "ml_model": ".\\data\\abhinavInfra\\ICICI\\ml_models\\rf_model_test_abhinavInfra_v7_20250611_211256.pkl",
+                "encoder": ".\\data\\abhinavInfra\\ICICI\\ledger_data\\rf_encoder_test_abhinavInfra_v7_20250611_211256.pkl",
+                "ledger_encoder":".\\data\\abhinavInfra\\ICICI\\embeddings\\ledger_encoder_Abhinav.pkl",
+                "ml_model_conf_thresold": 0.3,
+                "selected_columns": [
+                    "Narration",
+                    "Tally Ledger Actual"
+                ],
+                "target": "target",
+                "embedding_column": "Narration",
+                "embedding_target": "Tally Ledger Actual",
+                "hierarchy_2_threshold": 0.0,
+                "hierarchy_3_threshold": 0.5,
+                "UID": 11,
+                "suspense_keywords_middle": [
+                    ""
+                ],
+                "words_to_remove_from_description": [],
+                "ledgerNumpyFilePath": ".\\data\\abhinavInfra\\ICICI\\embeddings\\Abhinav_ledger_embeddings.npy",
+                "H3FilterList": [
+                    ""
+                ],
+                "intDimensionSize": 1536,
+                "intTreeSize": 200,
+                "intRetrainLowerThreshold": 2
+            },
+            "Suspense Ledger": "Suspense A/c."
+        }
+    },
+    "_info": {
+        "version": 0.5,
+        "change": "Database Config added",
+        "by": "Meetul"
+    }
+}
